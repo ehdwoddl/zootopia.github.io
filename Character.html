@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title> Character </title>
+    <style>
+        html, body {
+            height: auto;
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-size: 14px;
+            color: #ffffff;
+            background-color: black;
+            display: flex;
+            flex-direction: column;
+        }
+
+        li { list-style-type: none; }
+        .clear { clear: both; }
+
+        header {
+            width: 100%;
+            max-width: 1200px;
+            height: 60px;
+            margin: 0 auto;
+        }
+
+        #logo { float: left; margin: 10px 0 0 10px; }
+        #Clapperboard { float: right; margin: 20px 0 0 10px; }
+
+        #main_img {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 10px 0 0 0;
+            padding: 20px 0;
+            flex-grow: 1;
+        }
+
+        /* --- 스크린 --- */
+        .screen {
+            width: 70%;
+            max-width: 1200px;
+            background: #b5a08b;
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 0 50px rgba(0,0,0,0.4),
+                        0 0 100px rgba(0,0,0,0.5);
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            box-sizing: border-box;
+            aspect-ratio: 1.85/1;
+        }
+
+        @media (max-width: 1200px) {
+            .screen {
+                width: 90%;
+                aspect-ratio: auto;
+                height: auto;
+            }
+        }
+
+        .screen-inner {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff;
+        }
+
+        /* --- 캐릭터 그리드 --- */
+        .characters {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2vw;
+            width: 90%;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .char-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .char-card img {
+            width: 80%;
+            max-width: 200px;
+            aspect-ratio: 1/1;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .char-card h3 {
+            margin: 10px 0 5px 0;
+            font-size: 1.1rem;
+            color: #ffffff;
+        }
+
+        .char-card p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: #ececec;
+        }
+
+        footer {
+            width: 100%;
+            padding: 0;
+            margin-top: auto;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            gap: 2vw;
+            padding: 0;
+            margin: 0;
+        }
+
+        .menu li { list-style: none; }
+
+        .menu a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: clamp(80px, 12vw, 160px);
+            height: clamp(50px, 7vw, 100px);
+            background: #860701;
+            color: #470200;
+            text-decoration: none;
+            font-size: clamp(14px, 2.3vw, 24px);
+            font-weight: bold;
+            border-radius: 2.5vw 2.5vw 0 0;
+            box-shadow: 0 -0.6vw 0 #470200;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .menu a:hover {
+            transform: translateY(-0.3vw);
+            box-shadow: 0 -0.6vw 0 #470200;   
+        }
+
+        /* 모바일 대응 */
+        @media (max-width: 900px) {
+            .characters {
+                grid-template-columns: 1fr;
+                gap: 3vh;
+            }
+
+            .char-card img {
+                width: 50%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <a href="index.html"><img src="logo.png" alt="Logo"></a>
+        </div>
+        <div id="Clapperboard">
+            <a href="index.html"><img src="Clapperboard.png" alt="Clapperboard"></a>
+        </div>
+    </header>
+
+    <div class="clear"></div>
+
+    <section id="main_img">
+        <div class="screen">
+            <div class="screen-inner">
+                <div class="characters">
+                    <div class="char-card">
+                        <img src="Judy.png" alt="Judy Hopps">
+                        <h3> 주디 홉스 (Judy Hopps) </h3>
+                        <p>열정과 정의감 넘치는 토끼 경찰관, 주토피아를 지키기 위해 어려운 사건에도 굴하지 않는 용기 있는 영웅</p>
+                    </div>
+                    <div class="char-card">
+                        <img src="Nick.png" alt="Nick Wilde">
+                        <h3> 닉 와일드 (Nick Wilde) </h3>
+                        <p>재치와 순발력을 겸비한 여우 경찰관, 주디의 파트너로 함께 사건을 해결하며 믿음과 우정을 보여줌</p>
+                    </div>
+                    <div class="char-card">
+                        <img src="Gary.png" alt="Gary De’Snake">
+                        <h3> 게리 더 스네이크 (Gary De’Snake) </h3>
+                        <p>신비롭고 강렬한 존재감의 파충류 인물, 처음엔 오해를 받지만 진실이 밝혀지며 이야기 전개의 핵심 역할</p>
+                    </div>
+                    <div class="char-card">
+                        <img src="Winddancer.png" alt="Brian Winddancer">
+                        <h3> 브라이언 윈드댄서 (Brian Winddancer) </h3>
+                        <p>전직 배우 출신의 카리스마 있는 주토피아 시장, 도시와 주민을 위해 최선을 다하는 리더 캐릭터</p>
+                    </div>
+                    <div class="char-card">
+                        <img src="Nibbles.png" alt="Nibbles Maplestick">
+                        <h3> 니블스 메이플스틱 (Nibbles Maplestick) </h3>
+                        <p>열정 가득한 비버 전문가, 파충류와 관련된 단서를 제공하며 주디와 닉을 돕는 활발한 조력자</p>
+                    </div>
+                    <div class="char-card">
+                        <img src="Pawbert.png" alt="Pawbert Lynxley">
+                        <h3> 포버트 링슬리 (Pawbert Lynxley) </h3>
+                        <p>주토피아 유서 깊은 린클리 가문의 막내, 이야기 속에서 특유의 매력과 새로운 갈등 요소를 더해주는 인물</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <ul class="menu">
+            <li><a href="Plot.html"> Plot </a></li>
+            <li><a href="Teaser.html"> Teaser </a></li>
+            <li><a href="Character.html"> Character </a></li>
+            <li><a href="OST.html"> OST </a></li>
+            <li><a href="Gallery.html"> Gallery </a></li>
+        </ul>
+    </footer>
+</body>
+</html>

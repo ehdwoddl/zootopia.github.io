@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title> Zootopia </title>
+    <style>
+        html, body {
+            height: auto;
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-size: 14px;
+            color: #ffffff;
+            background-color: black;
+            display: flex;
+            flex-direction: column;
+        }
+
+        li { list-style-type: none; }
+        .clear { clear: both; }
+
+        header {
+            width: 100%;
+            max-width: 1200px;
+            height: 60px;
+            margin: 0 auto;
+        }
+        #logo { float: left; margin: 10px 0 0 10px; }
+        #Clapperboard { float: right; margin: 20px 0 0 10px; }
+
+        #main_img {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 10px 0 0 0;
+            padding: 20px 0;
+            flex-grow: 1;
+        }
+
+        /* --- 스크린 --- */
+        .screen {
+            width: 70%;
+            max-width: 1200px;
+            background: #b5a08b;
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 0 50px rgba(0,0,0,0.4),
+                        0 0 100px rgba(0,0,0,0.5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            box-sizing: border-box;
+            aspect-ratio: 1.85/1;
+        }
+
+        @media (max-width: 1200px) {
+            .screen {
+                width: 90%;
+                height: auto;
+                aspect-ratio: auto;
+            }
+        }
+
+        .screen-inner {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .screen-logo {
+            width: 60%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        footer {
+            width: 100%;
+            padding: 0;
+            margin-top: auto;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            gap: 2vw;
+            padding: 0;
+            margin: 0;
+        }
+
+        .menu li { list-style: none; }
+
+        .menu a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: clamp(80px, 12vw, 160px);
+            height: clamp(50px, 7vw, 100px);
+            background: #860701;
+            color: #470200;
+            text-decoration: none;
+            font-size: clamp(14px, 2.3vw, 24px);
+            font-weight: bold;
+            border-radius: 2.5vw 2.5vw 0 0;
+            box-shadow: 0 -0.6vw 0 #470200;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .menu a:hover {
+            transform: translateY(-0.3vw);
+            box-shadow: 0 -0.6vw 0 #470200;   
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <a href="index.html"><img src="logo.png" alt="Logo"></a>
+        </div>
+        <div id="Clapperboard">
+            <a href="index.html"><img src="Clapperboard.png" alt="Clapperboard"></a>
+        </div>
+    </header>
+
+    <div class="clear"></div>
+
+    <section id="main_img">
+        <div class="screen">
+            <div class="screen-inner">
+                <img src="logo2.png" alt="Zootopia Logo" class="screen-logo">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <ul class="menu">
+            <li><a href="Plot.html"> Plot </a></li>
+            <li><a href="Teaser.html"> Teaser </a></li>
+            <li><a href="Character.html"> Character </a></li>
+            <li><a href="OST.html"> OST </a></li>
+            <li><a href="Gallery.html"> Gallery </a></li>
+        </ul>
+    </footer>
+</body>
+</html>
